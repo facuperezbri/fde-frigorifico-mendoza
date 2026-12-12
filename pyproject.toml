@@ -1,0 +1,20 @@
+[project]
+name = "fde-frigorifico-mendoza"
+version = "0.1.0"
+description = "Add your description here"
+authors = [
+    { name = "Facundo Pérez Brizuela", email = "facundo.perez.brizuela@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "anthropic>=2.20.0",
+    "pydantic>=2.14.4",
+    "python-dotenv>=1.2.4",
+]
+
+[project.scripts]
+fde-frigorifico-mendoza = "fde_frigorifico_mendoza:main"
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14.0"]
+build-backend = "uv_build"

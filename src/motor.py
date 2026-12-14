@@ -1,13 +1,19 @@
 import asyncio
 import os
+import sys
 import time
-from pydantic import ValidationError
-from anthropic import RateLimitError, APIConnectionError, APIError
-from dotenv import load_dotenv
+from pathlib import Path
 
-from src.schemas import OrderInput, OrderOutput
+from anthropic import APIConnectionError, APIError, RateLimitError
+from dotenv import load_dotenv
+from pydantic import ValidationError
+
 from src.prompts import SYSTEM_PROMPT, USER_PROMPT_TEMPLATE
-from src.providers import LLMProvider, AnthropicProvider
+from src.providers import AnthropicProvider, LLMProvider
+from src.schemas import OrderInput, OrderOutput
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+
 
 load_dotenv()
 

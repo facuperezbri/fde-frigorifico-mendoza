@@ -11,7 +11,7 @@ Motor de clasificación e extracción de pedidos por WhatsApp para un frigorífi
 ## Instalación
 
 ```bash
-git clone <repo-url> fde-frigorifico-mendoza
+git clone https://github.com/facuperezbri/fde-frigorifico-mendoza.git
 cd fde-frigorifico-mendoza
 ```
 
